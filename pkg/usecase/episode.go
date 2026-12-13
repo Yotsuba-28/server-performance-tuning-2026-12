@@ -2,6 +2,7 @@ package usecase
 
 import (
 	"context"
+	"golang.org/x/sync/errgroup"
 
 	"github.com/CyberAgentHack/server-performance-tuning-2026-12/pkg/entity"
 	"github.com/CyberAgentHack/server-performance-tuning-2026-12/pkg/errcode"
