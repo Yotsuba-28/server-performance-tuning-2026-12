@@ -72,7 +72,7 @@ g.Go(func() (err error) {
 recs, err = u.external.ListRecommendations(gctx, episodeIDs)
 return err
 })
-if err := g.Wait(); err ! = nil { // 3 本とも終わるまで待つ
+if err := g.Wait(); err != nil { // 3 本とも終わるまで待つ
 return nil, errcode.New(err)
 }
 // 結果を使うのは、Wait のあと
